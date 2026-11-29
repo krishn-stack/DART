@@ -1,0 +1,12 @@
+{
+    "bloom.enabled": true,
+    "bloom.dimOpacity": 1,
+    "bloom.languageSettings": {
+        "dart": {
+            "dangerousEmphasis": false
+        }
+    },
+    "cSpell.words": [
+        "eicher"
+    ]
+}
