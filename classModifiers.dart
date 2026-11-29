@@ -1,4 +1,4 @@
-//abstract class Animal{}      // when abstract class is there, if we don't write all the cases of class Animal, it wont give error and don't show any output too as it wasn't handled.
+abstract class Animal{}      // when abstract class is there, if we don't write all the cases of class Animal, it wont give error and don't show any output too as it wasn't handled.
 
 // Therefore, a keyword 'sealed' was introduced which gives error if you dont initialize all the cases of class Animal in the Switch case.
 
