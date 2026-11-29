@@ -1,0 +1,8 @@
+name: Dart
+
+environment:
+  sdk: ^3.14.1
+
+dependencies:
+  http: ^1.6.0
+

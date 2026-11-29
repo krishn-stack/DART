@@ -8,7 +8,7 @@ void main(){
     try{
       print(10~/0);
     }
-    on ArgumentError catch(e){                  // used to catch some kind of exceptions either user-defined or in-built
+    on ArgumentError {                  // used to catch some kind of exceptions either user-defined or in-built
       print('Hello');
     }
     catch (e){                               // e-> exception

@@ -1,29 +1,29 @@
 <component name="libraryTable">
   <library name="Dart SDK">
     <CLASSES>
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/_internal" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/async" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/cli" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/collection" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/concurrent" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/convert" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/core" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/developer" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/ffi" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/html" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/indexed_db" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/io" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/isolate" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/js" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/js_interop" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/js_interop_unsafe" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/js_util" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/math" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/mirrors" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/svg" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/typed_data" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/web_audio" />
-      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows/lib/web_gl" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/_internal" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/async" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/cli" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/collection" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/concurrent" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/convert" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/core" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/developer" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/ffi" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/html" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/indexed_db" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/io" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/isolate" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/js" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/js_interop" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/js_interop_unsafe" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/js_util" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/math" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/mirrors" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/svg" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/typed_data" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/web_audio" />
+      <root url="file://$PROJECT_DIR$/../../../../dart-sdk-windows//lib/web_gl" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

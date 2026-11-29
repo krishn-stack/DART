@@ -80,7 +80,7 @@ void main(){
   print(optionalValue); // Output: null
 
   optionalValue = '42'; // Assigning a value to the optional variable
-  print(optionalValue!.length); // Output: 42
+  print(optionalValue.length); // Output: 42
   // ! is used to tell the compiler that the variable is not null at this point, so it can safely access its properties or methods. This ! works like if it is not null then access the property or method. It is called null assertion operator.
   
   optionalValue = null;
